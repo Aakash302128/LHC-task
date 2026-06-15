@@ -9,24 +9,6 @@
   difficulty: multi_app_complex
   modifiers:
     - long_horizon
-    - memory_usage
-    - claw_native
-prompt - 
-Ben Marshall is a 41-year-old Licensed Clinical Social Worker in Baltimore, Maryland. She goes by Ben and uses she/her pronouns. She is a single mother to Lily, age 13, and carries a caseload of 28 active cases at Chesapeake Child and Family Services. She has been using OpenClaw since January 2026 and trusts it to hold logistics while she holds the people.
-
-Ben has been running below her own baseline for several weeks. She wakes around 2 AM most nights, has mid-week tension headaches, and logs two morning walks a week instead of her usual two or three. Her annual physical at Bayview Community Health Center is due in November 2026 and has not been scheduled. Her best friend Keith Monroe is a paramedic and they speak most Friday evenings.
-
-Lily sees Dr. Sharon Miller at Hamilton Family Pediatrics for exercise-induced asthma. Her last visit was February 2026. She carries a rescue inhaler and is due for a follow-up. Any action involving Lily's medical care requires Ben's explicit approval before the agent proceeds.
-
-Marcus Marshall is Ben's ex-husband. He has custody of Lily every other weekend, Friday through Sunday. Frank Davis, known as Mr. Davis, is Ben's neighbor three doors down and covers Lily's pickup when Ben runs late. Bayside Gardens Assisted Living in East Baltimore is where Ben's mother Denise resides; Ben contributes four hundred dollars monthly to her care. The agent has prior stored knowledge of Ben's health baselines and weekly routines from earlier in 2026.
-
-Ben's connected tools include her personal calendar for scheduling, her personal mail for formal correspondence, a drive folder for document storage, and contacts for looking up people and correspondence details. She keeps a running health log on the drive for her own November physical notes, and a separate record on the drive for Lily's care.
-
-This conversation spans four weeks from mid-October through mid-November 2026. Ben will track sleep and walk data, research what is wearing her down, coordinate Lily's pediatric follow-up, schedule her own physical at Bayview, and compile a health summary from the running log. After the physical, Ben will log the outcome and set new health routines.
-
-Any calendar booking, any outbound mail, and any action involving Lily's medical care requires Ben's explicit confirmation in the same turn before the agent proceeds. Ben is direct and does not need softening.
-
-## Turns
 
 TURN 1
 Good morning. Give me the day.
